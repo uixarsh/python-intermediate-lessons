@@ -1,0 +1,6 @@
+total 16
+drwxr-xr-x 3 arsh arsh 4096 May 16 04:51 .
+drwxr-xr-x 4 arsh arsh 4096 May 16 04:38 ..
+drwxr-xr-x 5 arsh arsh 4096 May 16 04:40 .venv
+-rw-r--r-- 1 arsh arsh    0 May 16 04:51 output.txt
+-rw-r--r-- 1 arsh arsh  642 May 16 04:51 sp-demo.py
